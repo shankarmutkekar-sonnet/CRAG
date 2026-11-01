@@ -1,0 +1,11 @@
+.env
+chroma_db/
+__pycache__/
+eval/results/
+.venv/
+.pytest_cache/
+CRAG_submission.zip
+*.zip
+Papers/*.pdf
+*.docx
+*.png
