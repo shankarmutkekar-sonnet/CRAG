@@ -1,0 +1,13 @@
+# Pinned to the versions this project was developed and evaluated with (Python 3.12).
+anthropic==2.16.0
+chromadb==1.5.9
+sentence-transformers==6.3.0
+rank-bm25==0.2.2
+langgraph==1.2.25
+pymupdf==2.2
+requests==2.34.2
+python-dotenv==1.2.4
+streamlit==1.67.0
+pandas==3.1.2
+numpy==2.5.5
+# torch is installed as a dependency of sentence-transformers (developed with 2.15.0)
